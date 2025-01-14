@@ -10,7 +10,7 @@ Ingame, **run the command /ct files**
 
 ![ctfiles](https://i.imgur.com/9t7OU0n.png)
 
-After that, click on modules and you're on the folder where you should put RiccioFishingUtils.zip
+After that, click on modules and **put RiccioFishingUtils.zip** in it.
 
 ### Unziping:
 **Use windows extract all feature.** (I am assuming if you use Linux you know how to properly unzip modules)
