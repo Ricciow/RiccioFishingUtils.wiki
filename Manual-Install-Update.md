@@ -31,7 +31,7 @@ After that, click on modules and **put RiccioFishingUtils.zip** in it.
 
 When pressing extract this message may appear:
 
-![Replace All](https://i.imgur.com/iMVnr0k.png)
+![Replace All](https://filestore.community.support.microsoft.com/api/images/2fde598a-f4ea-4977-8d86-6c4f09c287b6?upload=true)
 
 If it does appear, **press Replace.**
 
