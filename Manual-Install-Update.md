@@ -23,9 +23,9 @@ After that, click on modules and **put RiccioFishingUtils.zip** in it.
 
 **Delete \RiccioFishingUtils:**
 
-![Delete](https://i.imgur.com/miH2zfX.png)
+![Delete](https://github.com/user-attachments/assets/2f4d387c-2d6a-4a64-a647-157e349250ae)
 
-![Deleted](https://i.imgur.com/XQcIkC3.png)
+![Deleted](https://github.com/user-attachments/assets/34d77f54-0ff4-4f05-b2dc-1bc188327c5c)
 
 **Press Extract**
 
