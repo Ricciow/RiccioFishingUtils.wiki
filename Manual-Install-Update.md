@@ -8,7 +8,7 @@ Ingame, **run the command /ct files**
 
 **It will open this folder:**
 
-![ctfiles](https://i.imgur.com/9t7OU0n.png)
+![ttfiles](https://github.com/user-attachments/assets/76f380ee-1e07-4991-996c-7866860ed369)
 
 After that, click on modules and **put RiccioFishingUtils.zip** in it.
 
@@ -19,7 +19,7 @@ After that, click on modules and **put RiccioFishingUtils.zip** in it.
 
 **It will open this window:**
 
-![Extract All](https://i.imgur.com/tE4yw1i.png)
+![Extract All](https://github.com/user-attachments/assets/05fa6558-14bf-4b23-8c63-676ca73c7cdf)
 
 **Delete \RiccioFishingUtils:**
 
