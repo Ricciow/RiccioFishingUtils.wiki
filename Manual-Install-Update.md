@@ -1,7 +1,7 @@
 # How to manually install RFU:
 
 ### Getting the latest version:
- The latest release can be found on [here](https://github.com/Ricciow/RiccioFishingUtils/releases).
+ The latest release can be found on [here](https://github.com/Ricciow/RiccioFishingUtils/releases/latest).
 
 ### Finding where to put:
 Ingame, **run the command /ct files**
