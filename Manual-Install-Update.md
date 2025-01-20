@@ -12,6 +12,8 @@ Ingame, **run the command /ct files**
 
 After that, click on modules and **put RiccioFishingUtils.zip** in it.
 
+![putrfumodules](https://github.com/user-attachments/assets/b5b73d28-3fa3-4387-8847-03714832785c)
+
 ### Unziping:
 **Use windows extract all feature.** (I am assuming if you use Linux you know how to properly unzip modules)
 
